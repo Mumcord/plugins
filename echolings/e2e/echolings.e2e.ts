@@ -169,14 +169,9 @@ async function clickIn(scope: () => ChainablePromiseElement, label: string): Pro
   await button.click();
 }
 
-/** Opens the full profile card of `name` from the member list. */
+/** Opens the full profile card of `name` from the channel tree. */
 async function openProfile(name: string): Promise<ChainablePromiseElement> {
-  const row = $(
-    `//button[contains(@class,'member')][.//span[contains(@class,'member__name') and normalize-space(text()[1])='${name}']]`,
-  );
-  await row.waitForExist({ timeout: 20_000 });
-  await row.scrollIntoView({ block: "center" });
-  await row.click();
+  await personRow(name).click();
   const full = $("//div[@id='profile-preview']//button[@aria-label='Full profile']");
   await full.waitForDisplayed();
   await full.click();

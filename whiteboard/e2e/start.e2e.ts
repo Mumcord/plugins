@@ -88,7 +88,9 @@ describe("Whiteboard: start, invite card and a sealed page", () => {
 
   it("offers /whiteboard in the chat box", async () => {
     await typeInComposer("/whiteboard");
-    const option = $("//div[@role='listbox'][@aria-label='Plugin commands']//*[@role='option']");
+    const option = $(
+      "//div[@role='listbox'][@aria-label='Slash commands']//div[@role='group'][div='Plugin commands']//*[@role='option']",
+    );
     await option.waitForDisplayed({ timeout: 10_000 });
     await expect(option).toHaveText(expect.stringContaining("/whiteboard"));
     await typeInComposer("");

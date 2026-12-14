@@ -154,7 +154,9 @@ describe("plugins: Dice roller between two clients", () => {
 
   it("AC-6.7: typing /roll offers the Dice roller command", async () => {
     await typeInComposer("/roll");
-    const option = $("//div[@role='listbox'][@aria-label='Plugin commands']//*[@role='option']");
+    const option = $(
+      "//div[@role='listbox'][@aria-label='Slash commands']//div[@role='group'][div='Plugin commands']//*[@role='option']",
+    );
     await option.waitForDisplayed({ timeout: 10_000 });
     await expect(option).toHaveText(expect.stringContaining("/roll"));
     await expect(option).toHaveText(expect.stringContaining("Dice roller"));
