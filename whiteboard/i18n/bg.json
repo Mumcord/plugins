@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
   "manifest.description": "Споделена безкрайна дъска за гласовия ви канал: скицирайте, залепяйте бележки, представяйте с лазер и експортирайте като PNG, SVG или PDF.",
+  "app_menu.start.label": "Стартирай whiteboard",
   "stage.title": "Whiteboard",
   "board.untitled": "Дъска без име",
   "person.you": "Ти",

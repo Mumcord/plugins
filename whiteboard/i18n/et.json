@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
   "manifest.description": "Jagatud lõputu tahvel sinu häälekanalile: joonista, lisa kleebisemärkmeid, esita laserosutiga ja ekspordi PNG, SVG või PDF kujul.",
+  "app_menu.start.label": "Alusta tahvlit",
   "stage.title": "Whiteboard",
   "board.untitled": "Nimetu tahvel",
   "person.you": "Sina",
@@ -123,7 +124,7 @@
   "dialog.lines.posted": "Postitatud vestlusesse.",
   "dialog.lines.notPermitted": "Mumcord ei lubanud vestlusrida. Lülita Whiteboardi jaoks sisse \"Saada vestlussõnumeid\" ja klõpsa uuesti.",
   "dialog.lines.error": "Rida ei saanud postitada ({{error}}).",
-  "line.start": "{{name}} alustas tahvlit. Joonista koos Mumcordiga (Apps → Alusta tahvlit) või kuula ja räägi lihtsalt kaasa.",
+  "line.start": "{{name}} alustas tahvlit. Joonista koos Mumcordiga (Rakendused → Alusta tahvlit) või kuula ja räägi lihtsalt kaasa.",
   "line.summary": "\"{{title}}\" · {{people}} · {{items}}. Palu kasutajalt {{name}} tahvli PNG-d või PDF-i.",
   "line.people_one": "{{count}} inimene",
   "line.people_other": "{{count}} inimest",

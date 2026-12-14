@@ -3,7 +3,7 @@
   "id": "mumbot-music",
   "name": "Mumbot Music",
   "description": "Control a mumbot music bot in your channel: now playing, skip, volume, queue and adding tracks.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "api": "^1.0",
   "authors": ["Mumcord team"],
   "license": "AGPL-3.0-or-later",

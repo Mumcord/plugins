@@ -19,6 +19,14 @@ use crate::wire::{
 };
 use mumcord_plugin_sdk::{events::Event, i18n::Strings};
 
+/// The texts in all 37 Mumcord languages. Listed here because `i18n_all!` of SDK 0.13.0 covers only
+/// the first 24.
+pub(crate) const TRANSLATIONS: &[(&str, &str)] = mumcord_plugin_sdk::i18n_embed![
+    "bg", "bs", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "ga", "hi", "hr", "hu", "is",
+    "it", "ja", "ko", "lt", "lv", "mt", "nb", "nl", "pl", "pt", "ro", "sk", "sl", "sr", "sv",
+    "tlh", "tr", "uk", "zh", "zh-HK", "zh-TW"
+];
+
 /// The tally goes out at most once per 2 s (FR-6.81) and right after a 2 s wait for more votes.
 pub const TALLY_DELAY_MS: u32 = 2_000;
 /// When the host is out of send budget, the queue is tried again after this delay.
@@ -273,7 +281,7 @@ pub struct Texts(Strings);
 
 impl Default for Texts {
     fn default() -> Self {
-        Self(Strings::new(mumcord_plugin_sdk::i18n_all!()))
+        Self(Strings::new(TRANSLATIONS))
     }
 }
 

@@ -78,7 +78,7 @@ The page gets the fit from the plugin over the web view bridge: it sends `ready`
 
 ## Translations
 
-All texts live in `i18n/<language>.json`, one file for each of Mumcord's 24 languages.
+All texts live in `i18n/<language>.json`, one file for each of Mumcord's 37 languages.
 
 ## EVE Online data and trademarks
 

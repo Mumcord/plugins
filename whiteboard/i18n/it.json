@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
-  "manifest.description": "Una lavagna condivisa e infinita per il tuo canale vocale: disegna, aggiungi note adesive, presenta con il laser ed esporta come PNG, SVG o PDF.",
+  "manifest.description": "Una lavagna condivisa e infinita per il tuo canale vocale: disegna, aggiungi note adesive, presenta con il laser, esporta in PNG, SVG o PDF.",
+  "app_menu.start.label": "Avvia lavagna",
   "stage.title": "Whiteboard",
   "board.untitled": "Lavagna senza titolo",
   "person.you": "Tu",

@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
-  "manifest.description": "Um quadro partilhado e infinito para o seu canal de voz: desenhe, adicione notas autocolantes, apresente com um laser e exporte como PNG, SVG ou PDF.",
+  "manifest.description": "Um quadro partilhado e infinito para o seu canal de voz: desenhe, cole notas, apresente com um laser e exporte como PNG, SVG ou PDF.",
+  "app_menu.start.label": "Iniciar whiteboard",
   "stage.title": "Whiteboard",
   "board.untitled": "Quadro sem título",
   "person.you": "Você",

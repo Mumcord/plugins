@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
   "manifest.description": "Bord kondiviż bla tarf għall-kanal tal-vuċi tiegħek: iddisinja, żid noti adeżivi, ippreżenta bil-laser u esporta bħala PNG, SVG jew PDF.",
+  "app_menu.start.label": "Ibda lavanja",
   "stage.title": "Whiteboard",
   "board.untitled": "Bord bla titlu",
   "person.you": "Int",

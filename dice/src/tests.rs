@@ -1047,7 +1047,7 @@ fn rolling_cards_have_a_still_frame_and_labels() {
 
 // ---------------------------------------------------------------- languages
 
-const FILES: &[(&str, &str)] = mumcord_plugin_sdk::i18n_all!();
+const FILES: &[(&str, &str)] = crate::text::TRANSLATIONS;
 const PLURAL_SUFFIXES: [&str; 6] = ["_zero", "_one", "_two", "_few", "_many", "_other"];
 
 fn load(json: &str) -> BTreeMap<String, String> {
@@ -1076,7 +1076,7 @@ fn placeholders(text: &str) -> Vec<String> {
 
 #[test]
 fn every_language_has_the_keys_of_english() {
-    assert_eq!(FILES.len(), 24);
+    assert_eq!(FILES.len(), 37);
     let english = load(
         FILES
             .iter()

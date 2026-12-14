@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
-  "manifest.description": "Un tableau partagé et sans limites pour votre canal vocal : dessinez, ajoutez des notes adhésives, présentez avec un laser et exportez en PNG, SVG ou PDF.",
+  "manifest.description": "Un tableau partagé et sans limites pour votre canal vocal : dessin, notes adhésives, pointeur laser et export en PNG, SVG ou PDF.",
+  "app_menu.start.label": "Lancer le tableau blanc",
   "stage.title": "Whiteboard",
   "board.untitled": "Tableau sans titre",
   "person.you": "Vous",
@@ -123,7 +124,7 @@
   "dialog.lines.posted": "Publié dans le chat.",
   "dialog.lines.notPermitted": "Mumcord n'a pas autorisé la ligne de chat. Activez « Envoyer des messages de chat » pour Whiteboard, puis cliquez à nouveau.",
   "dialog.lines.error": "Impossible de publier la ligne ({{error}}).",
-  "line.start": "{{name}} a lancé un tableau blanc. Dessinez ensemble avec Mumcord (Applications → Lancer le tableau blanc), ou écoutez simplement et participez à l'oral.",
+  "line.start": "{{name}} a lancé un tableau blanc. Dessinez ensemble avec Mumcord (Applis → Lancer le tableau blanc), ou écoutez simplement et participez à l'oral.",
   "line.summary": "« {{title}} » · {{people}} · {{items}}. Demandez à {{name}} un PNG ou un PDF du tableau.",
   "line.people_one": "{{count}} personne",
   "line.people_other": "{{count}} personnes",

@@ -10,6 +10,14 @@ use crate::history::{History, Store};
 use crate::names;
 use crate::view;
 
+/// The texts in all 37 Mumcord languages. Listed here because `i18n_all!` of SDK 0.13.0 covers only
+/// the first 24.
+pub(crate) const TRANSLATIONS: &[(&str, &str)] = mumcord_plugin_sdk::i18n_embed![
+    "bg", "bs", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "ga", "hi", "hr", "hu", "is",
+    "it", "ja", "ko", "lt", "lv", "mt", "nb", "nl", "pl", "pt", "ro", "sk", "sl", "sr", "sv",
+    "tlh", "tr", "uk", "zh", "zh-HK", "zh-TW"
+];
+
 /// Fits kept for their Open button; older cards lose the button. A fit is at most 4 KiB.
 pub const KEPT_FITS: usize = 30;
 
@@ -73,7 +81,7 @@ pub struct App {
 impl Default for App {
     fn default() -> Self {
         Self {
-            strings: Strings::new(mumcord_plugin_sdk::i18n_all!()),
+            strings: Strings::new(TRANSLATIONS),
             fits: VecDeque::new(),
             dropped: Vec::new(),
             next_card: 1,

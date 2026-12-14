@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
   "manifest.description": "En fælles, endeløs tavle til din stemmekanal: skitsér, sæt post-its op, præsentér med laseren og eksportér som PNG, SVG eller PDF.",
+  "app_menu.start.label": "Start whiteboard",
   "stage.title": "Whiteboard",
   "board.untitled": "Unavngivet tavle",
   "person.you": "Dig",

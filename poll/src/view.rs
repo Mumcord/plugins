@@ -353,7 +353,7 @@ mod tests {
     use crate::wire::VoterEntry;
 
     fn english() -> Strings {
-        Strings::new(mumcord_plugin_sdk::i18n_all!())
+        Strings::new(crate::app::TRANSLATIONS)
     }
 
     #[test]

@@ -16,7 +16,7 @@ checksum = "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06"
 
 [[package]]
 name = "echolings"
-version = "1.0.0"
+version = "1.1.0"
 dependencies = [
  "mumcord-plugin-sdk",
  "serde",
@@ -105,9 +105,9 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
 name = "mumcord-plugin-sdk"
-version = "0.6.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3f075a531b2a5f5100293a9716f397001647de29007d484b75ffacf7c32f9b19"
+checksum = "a311478f297ea5a08556828319385287551847c0136df067ccbc7e3c656a0cbe"
 dependencies = [
  "serde",
  "serde_json",

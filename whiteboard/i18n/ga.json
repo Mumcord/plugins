@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
-  "manifest.description": "Clár comhroinnte gan teorainn do do chainéal gutha: déan sceitseáil, cuir nótaí greamaitheacha leis, taispeáin le léasar agus easpórtáil mar PNG, SVG nó PDF.",
+  "manifest.description": "Clár comhroinnte gan teorainn do do chainéal gutha: sceitseáil, nótaí greamaitheacha, cur i láthair le léasar, easpórtáil PNG, SVG, PDF.",
+  "app_menu.start.label": "Tosaigh clár bán",
   "stage.title": "Whiteboard",
   "board.untitled": "Clár gan ainm",
   "person.you": "Tú",

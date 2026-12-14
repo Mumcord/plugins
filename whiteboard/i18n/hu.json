@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
   "manifest.description": "Közös, végtelen tábla a hangcsatornádnak: rajzolj, tegyél fel cetliket, mutass lézerrel, és exportálj PNG, SVG vagy PDF formátumban.",
+  "app_menu.start.label": "Indítás: tábla",
   "stage.title": "Whiteboard",
   "board.untitled": "Névtelen tábla",
   "person.you": "Te",

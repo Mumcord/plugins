@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
   "manifest.description": "A shared, endless board for your voice channel: sketch, add sticky notes, present with a laser and export as PNG, SVG or PDF.",
+  "app_menu.start.label": "Start whiteboard",
   "stage.title": "Whiteboard",
   "board.untitled": "Untitled board",
   "person.you": "You",

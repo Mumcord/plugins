@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
   "manifest.description": "Bendra begalinė lenta jūsų balso kanalui: piešikite, lipdykite lipnius lapelius, pristatykite lazeriu ir eksportuokite kaip PNG, SVG ar PDF.",
+  "app_menu.start.label": "Pradėti lentą",
   "stage.title": "Whiteboard",
   "board.untitled": "Lenta be pavadinimo",
   "person.you": "Jūs",

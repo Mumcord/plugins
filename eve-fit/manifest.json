@@ -3,7 +3,7 @@
   "id": "eve-fit",
   "name": "EVE fit",
   "description": "Shows EVE Online ship fits pasted into the chat as a tidy card with the full fit one click away.",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "api": "^1.0",
   "authors": ["Mumcord team"],
   "license": "AGPL-3.0-or-later",

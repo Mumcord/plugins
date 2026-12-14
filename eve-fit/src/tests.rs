@@ -847,7 +847,7 @@ fn a_language_change_sends_the_page_its_new_texts() {
 
 #[test]
 fn the_page_message_escapes_the_pasted_text_and_fits_the_bridge() {
-    let strings = Strings::new(mumcord_plugin_sdk::i18n_all!());
+    let strings = Strings::new(crate::app::TRANSLATIONS);
     let odd = "[Rifter, \"Q\\uote\"]\r\n\tDamage Control II\u{1}\u{7f} é 漢";
     let message = view::webview_message(&strings, "en", odd);
     let value: serde_json::Value = serde_json::from_str(&message).expect("valid JSON");

@@ -3,7 +3,7 @@
   "id": "poll",
   "name": "Poll",
   "description": "Ask the channel a question with up to ten options and watch the votes come in live.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "api": "^1.0",
   "authors": ["Mumcord team"],
   "license": "AGPL-3.0-or-later",

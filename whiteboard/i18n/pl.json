@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
   "manifest.description": "Wspólna, nieskończona tablica dla Twojego kanału głosowego: szkicuj, dodawaj karteczki, prezentuj laserem i eksportuj jako PNG, SVG lub PDF.",
+  "app_menu.start.label": "Uruchom whiteboard",
   "stage.title": "Whiteboard",
   "board.untitled": "Tablica bez nazwy",
   "person.you": "Ty",
