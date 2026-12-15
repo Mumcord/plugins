@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
   "manifest.description": "En delad, oändlig tavla för din röstkanal: skissa, lägg till klisterlappar, presentera med laser och exportera som PNG, SVG eller PDF.",
+  "app_menu.start.label": "Starta whiteboard",
   "stage.title": "Whiteboard",
   "board.untitled": "Namnlös tavla",
   "person.you": "Du",

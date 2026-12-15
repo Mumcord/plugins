@@ -10,6 +10,14 @@ use std::collections::BTreeMap;
 
 use mumcord_plugin_sdk::{events::Event, i18n::Strings};
 
+/// The texts in all 37 Mumcord languages. Listed here because `i18n_all!` of SDK 0.13.0 covers only
+/// the first 24.
+pub(crate) const TRANSLATIONS: &[(&str, &str)] = mumcord_plugin_sdk::i18n_embed![
+    "bg", "bs", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "ga", "hi", "hr", "hu", "is",
+    "it", "ja", "ko", "lt", "lv", "mt", "nb", "nl", "pl", "pt", "ro", "sk", "sl", "sr", "sv",
+    "tlh", "tr", "uk", "zh", "zh-HK", "zh-TW"
+];
+
 /// Prefix of the page's keys in `i18n/<lang>.json`.
 pub const PAGE_PREFIX: &str = "page.";
 /// Every key the page uses, with its English text (the page's own fallback).
@@ -18,7 +26,7 @@ const PAGE_KEYS: &str = include_str!("../web/board/strings-keys.json");
 pub const MAX_UI_CHARS: usize = 200;
 
 thread_local! {
-    static STRINGS: RefCell<Strings> = RefCell::new(Strings::new(mumcord_plugin_sdk::i18n_all!()));
+    static STRINGS: RefCell<Strings> = RefCell::new(Strings::new(TRANSLATIONS));
     static LANG: RefCell<String> = RefCell::new("en".to_owned());
 }
 

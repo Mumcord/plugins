@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
-  "manifest.description": "Zajednička, beskrajna ploča za vaš glasovni kanal: skicirajte, dodajte ljepljive bilješke, prezentirajte laserom i izvezite u PNG, SVG ili PDF.",
+  "manifest.description": "Zajednička, beskrajna ploča za vaš glasovni kanal: skicirajte, lijepite bilješke, prezentirajte laserom i izvezite u PNG, SVG ili PDF.",
+  "app_menu.start.label": "Pokreni ploču",
   "stage.title": "Whiteboard",
   "board.untitled": "Ploča bez naziva",
   "person.you": "Vi",

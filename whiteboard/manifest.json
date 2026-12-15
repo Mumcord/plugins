@@ -3,7 +3,7 @@
   "id": "whiteboard",
   "name": "Whiteboard",
   "description": "A shared, endless board for your voice channel: sketch, add sticky notes, present with a laser and export as PNG, SVG or PDF.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "api": "^1.1",
   "authors": ["Mumcord team"],
   "license": "AGPL-3.0-or-later",

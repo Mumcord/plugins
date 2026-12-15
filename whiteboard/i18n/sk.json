@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
-  "manifest.description": "Zdieľaná nekonečná tabuľa pre váš hlasový kanál: kreslite, pridávajte lepiace poznámky, prezentujte laserom a exportujte ako PNG, SVG alebo PDF.",
+  "manifest.description": "Zdieľaná nekonečná tabuľa pre váš hlasový kanál: kreslite, pridávajte lístky, prezentujte laserom a exportujte ako PNG, SVG alebo PDF.",
+  "app_menu.start.label": "Spustiť whiteboard",
   "stage.title": "Whiteboard",
   "board.untitled": "Tabuľa bez názvu",
   "person.you": "Vy",

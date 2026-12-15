@@ -17,7 +17,7 @@ this for you):
 
 ```toml
 [dependencies]
-mumcord-plugin-sdk = "0.6"
+mumcord-plugin-sdk = "0.13"
 ```
 
 ## Lifecycle

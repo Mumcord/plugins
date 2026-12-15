@@ -63,7 +63,7 @@ workflow. `e2e/changed-plugins.sh <base>` prints the selection.
 
 ### Which Mumcord the E2E tests use
 
-`e2e/mumcord-version` pins a **Mumcord release tag** (now `v0.7.2`). CI builds that tag once with its
+`e2e/mumcord-version` pins a **Mumcord release tag** (now `v0.13.0`). CI builds that tag once with its
 test backend (a downloaded release has no WebDriver backend) and caches the app, the E2E image and
 the `mumcord-plugin` CLI per tag. A tag never changes, so the tests never depend on unreleased
 Mumcord code.
@@ -94,7 +94,7 @@ Such a plugin still runs `cargo test` in CI. Its mock-host scenarios, its E2E sp
 ### The registry CLI pin
 
 The `check` and `publish` workflows install `mumcord-plugin` from the ref in
-`.github/mumcord-cli-ref` (branch or tag of `Mumcord/mumcord`, cached per commit), now `v0.7.2`. It needs a CLI that writes
+`.github/mumcord-cli-ref` (branch or tag of `Mumcord/mumcord`, cached per commit), now `v0.13.0`. It needs a CLI that writes
 the `v1.1` index (`site-data`), checks `min_mumcord` and knows API 1.1, so it is 0.7.0 or later and
 moves together with `e2e/mumcord-version`. Locally, `MUMCORD_PLUGIN=<path>` selects a
 CLI for `.github/scripts/registry.py`.

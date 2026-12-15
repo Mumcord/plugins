@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
   "manifest.description": "Kopīga bezgalīga tāfele jūsu balss kanālam: zīmējiet, pievienojiet līmlapiņas, prezentējiet ar lāzeru un eksportējiet kā PNG, SVG vai PDF.",
+  "app_menu.start.label": "Sākt tāfeli",
   "stage.title": "Whiteboard",
   "board.untitled": "Tāfele bez nosaukuma",
   "person.you": "Jūs",

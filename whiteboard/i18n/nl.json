@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
   "manifest.description": "Een gedeeld, eindeloos bord voor je spraakkanaal: schets, plak notities, presenteer met een laser en exporteer als PNG, SVG of PDF.",
+  "app_menu.start.label": "Whiteboard starten",
   "stage.title": "Whiteboard",
   "board.untitled": "Naamloos bord",
   "person.you": "Jij",

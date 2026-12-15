@@ -1,6 +1,6 @@
 {
   "manifest.name": "Lanceur de dés",
-  "manifest.description": "Lancez des dés dans le chat avec /roll. Toutes les personnes ayant le plugin vérifient chaque lancer, personne ne peut donc truquer un résultat.",
+  "manifest.description": "Lancez des dés dans le chat avec /roll. Chaque personne ayant le plugin vérifie chaque lancer, donc personne ne peut tricher.",
   "you": "Vous",
   "card.title": "{{who}} lance {{roll}}",
   "card.title_me": "Tu lances {{roll}}",

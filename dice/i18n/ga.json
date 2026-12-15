@@ -1,6 +1,6 @@
 {
   "manifest.name": "Rolladh dísle",
-  "manifest.description": "Caith dísle sa chomhrá le /roll. Seiceálann gach duine leis an bhforlíontán gach caitheamh, mar sin ní féidir le héinne toradh a dhéanamh suas.",
+  "manifest.description": "Caith dísle sa chomhrá le /roll. Seiceálann gach duine leis an bhforlíontán gach caitheamh, mar sin ní féidir caimiléireacht a dhéanamh.",
   "you": "Tú",
   "card.title": "Caitheann {{who}} {{roll}}",
   "card.title_me": "Caitheann tú {{roll}}",

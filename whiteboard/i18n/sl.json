@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
-  "manifest.description": "Skupna neskončna tabla za vaš glasovni kanal: skicirajte, dodajte lepljive listke, predstavljajte z laserjem in izvozite kot PNG, SVG ali PDF.",
+  "manifest.description": "Skupna neskončna tabla za vaš glasovni kanal: skicirajte, dodajte listke, predstavljajte z laserjem in izvozite kot PNG, SVG ali PDF.",
+  "app_menu.start.label": "Začni whiteboard",
   "stage.title": "Whiteboard",
   "board.untitled": "Tabla brez imena",
   "person.you": "Vi",

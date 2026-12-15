@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
-  "manifest.description": "O tablă comună și nesfârșită pentru canalul tău vocal: schițează, adaugă notițe adezive, prezintă cu un laser și exportă ca PNG, SVG sau PDF.",
+  "manifest.description": "O tablă comună și nesfârșită pentru canalul tău vocal: schițează, adaugă notițe, prezintă cu un laser și exportă ca PNG, SVG sau PDF.",
+  "app_menu.start.label": "Pornește whiteboard",
   "stage.title": "Whiteboard",
   "board.untitled": "Tablă fără titlu",
   "person.you": "Tu",

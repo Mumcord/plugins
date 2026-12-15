@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
   "manifest.description": "Jaettu, rajaton taulu äänikanavallesi: piirrä, lisää muistilappuja, esitä laserosoittimella ja vie PNG-, SVG- tai PDF-tiedostoksi.",
+  "app_menu.start.label": "Aloita whiteboard",
   "stage.title": "Whiteboard",
   "board.untitled": "Nimetön taulu",
   "person.you": "Sinä",
@@ -123,7 +124,7 @@
   "dialog.lines.posted": "Lähetetty chattiin.",
   "dialog.lines.notPermitted": "Mumcord ei sallinut chat-riviä. Ota \"Lähetä chat-viestejä\" käyttöön Whiteboardille ja napsauta uudelleen.",
   "dialog.lines.error": "Riviä ei voitu lähettää ({{error}}).",
-  "line.start": "{{name}} aloitti whiteboardin. Piirrä mukana Mumcordilla (Apps → Aloita whiteboard) tai kuuntele ja puhu mukana.",
+  "line.start": "{{name}} aloitti whiteboardin. Piirrä mukana Mumcordilla (Sovellukset → Aloita whiteboard) tai kuuntele ja puhu mukana.",
   "line.summary": "\"{{title}}\" · {{people}} · {{items}}. Pyydä käyttäjältä {{name}} taulusta PNG- tai PDF-tiedosto.",
   "line.people_one": "{{count}} henkilö",
   "line.people_other": "{{count}} henkilöä",

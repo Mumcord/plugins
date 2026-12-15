@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
   "manifest.description": "Una pizarra compartida e infinita para tu canal de voz: dibuja, añade notas adhesivas, presenta con un láser y exporta como PNG, SVG o PDF.",
+  "app_menu.start.label": "Iniciar pizarra",
   "stage.title": "Whiteboard",
   "board.untitled": "Pizarra sin título",
   "person.you": "Tú",

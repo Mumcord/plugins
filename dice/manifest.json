@@ -3,7 +3,7 @@
   "id": "dice",
   "name": "Dice roller",
   "description": "Roll dice in chat with /roll. Everyone with the plugin checks each roll, so nobody can fake a result.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "api": "^1.0",
   "authors": ["Mumcord team"],
   "license": "AGPL-3.0-or-later",

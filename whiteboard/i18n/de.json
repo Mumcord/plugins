@@ -1,6 +1,7 @@
 {
   "manifest.name": "Whiteboard",
-  "manifest.description": "Ein gemeinsames, endloses Board für deinen Sprachkanal: skizziere, klebe Haftnotizen auf, präsentiere mit dem Laser und exportiere als PNG, SVG oder PDF.",
+  "manifest.description": "Ein gemeinsames, endloses Board für deinen Sprachkanal: skizzieren, Haftnotizen kleben, mit Laser präsentieren, als PNG, SVG, PDF speichern.",
+  "app_menu.start.label": "Whiteboard starten",
   "stage.title": "Whiteboard",
   "board.untitled": "Unbenanntes Board",
   "person.you": "Du",
