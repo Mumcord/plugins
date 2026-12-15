@@ -29,7 +29,7 @@ export function createDialogs(t, send, scope, preview) {
   };
 
   const shell = (titleId, role) => {
-    const dialog = el("dialog", { class: "wb-dialog wb-dialog--board", "aria-labelledby": titleId, role });
+    const dialog = el("dialog", { class: "mc-dialog wb-dialog", "aria-labelledby": titleId, role });
     dialog.addEventListener("close", () => {
       if (open?.dialog === dialog) close();
     });
@@ -38,17 +38,17 @@ export function createDialogs(t, send, scope, preview) {
   };
 
   const radio = (name, value, label, hint, checked) =>
-    el("label", { class: "wb-opt" }, [
+    el("label", { class: "mc-option wb-opt" }, [
       el("input", { type: "radio", name, value, checked }),
       el("span", { class: "wb-opt__t" }, [el("b", { text: label }), hint ? el("span", { text: hint }) : null]),
     ]);
 
-  const fieldset = (legend, children) => el("fieldset", { class: "wb-fs" }, [el("legend", { text: legend }), ...children]);
+  const fieldset = (legend, children) => el("fieldset", { class: "mc-options wb-fs" }, [el("legend", { text: legend }), ...children]);
 
   const select = (name, label, options, value) => {
     const s = el(
       "select",
-      { name, class: "wb-select" },
+      { name },
       options.map(([v, text]) => el("option", { value: v, text, selected: v === value })),
     );
     return el("label", { class: "wb-field" }, [el("span", { text: label }), s]);
@@ -64,8 +64,8 @@ export function createDialogs(t, send, scope, preview) {
     const body = el("div", { class: "wb-export" });
     const note = noteLine();
     const privacy = el("p", { class: "wb-note wb-note--muted" });
-    const primary = el("button", { class: "wb-button", type: "submit" });
-    const cancel = el("button", { class: "wb-button wb-button--quiet", type: "button", text: t("dlg.cancel") });
+    const primary = el("button", { class: "mc-button mc-button--primary", type: "submit" });
+    const cancel = el("button", { class: "mc-button", type: "button", text: t("dlg.cancel") });
     cancel.addEventListener("click", close);
 
     const canvas = el("canvas", { class: "wb-export__canvas", width: 480, height: 270, "aria-hidden": "true" });
@@ -92,13 +92,13 @@ export function createDialogs(t, send, scope, preview) {
         select("scale", t("exp.size"), [["1", t("exp.scale1")], ["2", t("exp.scale2")], ["4", t("exp.scale4")]], toChat ? "1" : "2"),
         select("bg", t("exp.background"), [["paper", t("exp.bgPaper")], ["none", t("exp.bgNone")]], "paper"),
       ]),
-      el("label", { class: "wb-switch-row" }, [
-        el("input", { type: "checkbox", role: "switch", name: "names", class: "wb-switch" }),
+      el("label", { class: "mc-option wb-switch-row" }, [
+        el("input", { type: "checkbox", role: "switch", name: "names" }),
         el("span", {}, [el("b", { text: t("exp.names") }), el("span", { class: "wb-muted", text: t("exp.namesHint") })]),
       ]),
     );
-    form.append(body, el("div", { class: "wb-export__foot" }, [note, privacy, el("div", { class: "wb-dlg-actions" }, [cancel, primary])]));
-    dialog.append(el("h2", { id: "wb-exp-t", text: msg.title }), form);
+    form.append(body, el("div", { class: "wb-export__foot" }, [note, privacy, el("div", { class: "mc-dialog__actions" }, [cancel, primary])]));
+    dialog.append(el("h2", { id: "wb-exp-t", class: "mc-dialog__title", text: msg.title }), form);
 
     const value = (name) => form.querySelector(`input[name="${name}"]:checked`)?.value;
     const input = (name, v) => form.querySelector(`input[name="${name}"][value="${v}"]`);
@@ -146,8 +146,8 @@ export function createDialogs(t, send, scope, preview) {
     const dialog = shell("wb-clr-t", "alertdialog");
     dialog.classList.add("wb-dialog--small");
     dialog.setAttribute("aria-describedby", "wb-clr-d");
-    const keep = el("button", { class: "wb-button wb-button--quiet", type: "button", text: t("clr.keep") });
-    const clear = el("button", { class: "wb-button wb-button--danger", type: "button", text: t("clr.button") });
+    const keep = el("button", { class: "mc-button", type: "button", text: t("clr.keep") });
+    const clear = el("button", { class: "mc-button mc-button--danger", type: "button", text: t("clr.button") });
     keep.addEventListener("click", close);
     clear.addEventListener("click", () => {
       send({ t: "clear" });
@@ -155,10 +155,10 @@ export function createDialogs(t, send, scope, preview) {
     });
     const note = noteLine();
     dialog.append(
-      el("h2", { id: "wb-clr-t", text: t("clr.title") }),
+      el("h2", { id: "wb-clr-t", class: "mc-dialog__title", text: t("clr.title") }),
       el("p", { id: "wb-clr-d", class: "wb-dialog__text" }, [msg.body, " ", t("clr.undoHint")]),
       note,
-      el("div", { class: "wb-dlg-actions" }, [keep, clear]),
+      el("div", { class: "mc-dialog__actions" }, [keep, clear]),
     );
     open = { dialog, note, primary: clear, busy: false };
     dialog.showModal();
@@ -181,7 +181,7 @@ export function createDialogs(t, send, scope, preview) {
 
   function showToast(text, withUndo, untilMs) {
     hideToast();
-    const undo = withUndo ? el("button", { class: "wb-button", type: "button", text: t("clr.undo") }) : null;
+    const undo = withUndo ? el("button", { class: "mc-button mc-button--primary", type: "button", text: t("clr.undo") }) : null;
     undo?.addEventListener("click", () => send({ t: "undo-clear" }));
     toast = el("div", { class: "wb-toast glass", role: "status" }, [el("span", { text }), undo]);
     document.body.append(toast);

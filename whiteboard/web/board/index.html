@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Whiteboard</title>
+    <link rel="stylesheet" href="/.mumcord/ui-kit-1.css" />
     <link rel="stylesheet" href="board.css" />
   </head>
   <body>
@@ -41,10 +42,10 @@
       </div>
     </div>
     <div id="announce" class="sr-only" aria-live="polite"></div>
-    <dialog id="help" class="wb-dialog" aria-labelledby="help-title">
-      <h2 id="help-title"></h2>
+    <dialog id="help" class="mc-dialog wb-dialog" aria-labelledby="help-title">
+      <h2 id="help-title" class="mc-dialog__title"></h2>
       <dl id="help-keys" class="wb-keys"></dl>
-      <button id="help-close" class="wb-dialog__close" type="button"></button>
+      <button id="help-close" class="mc-button mc-button--primary" type="button"></button>
     </dialog>
     <script type="module" src="board.js"></script>
   </body>

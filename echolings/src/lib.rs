@@ -19,8 +19,7 @@ use mumcord_plugin_sdk::{
     },
     log, notify,
     peers::{self, Target},
-    theme::{self, Mode},
-    timers,
+    theme, timers,
     types::{Error, StartInfo},
     ui::{self as host_ui, El, Slot},
     webview::{self, Place},
@@ -73,7 +72,6 @@ struct App {
     retry: Option<(Target, u8, Vec<u8>)>,
     retry_timer: Option<u32>,
     language: String,
-    dark: bool,
     race: Option<Race>,
     /// Closes the lobby of a race the user hosts.
     race_lobby_timer: Option<u32>,
@@ -757,7 +755,6 @@ impl App {
             t: &self.t,
             language: &self.language,
             motion: self.motion(),
-            dark: self.dark,
             me,
             pet_of: &pet_of,
         };
@@ -1104,7 +1101,6 @@ impl App {
             Event::SelfChanged(state) => self.self_changed(state, now),
             Event::ThemeChanged(theme) => {
                 self.reduced_motion = theme.reduced_motion;
-                self.dark = theme.mode == Mode::Dark;
                 self.render(now);
                 self.post_race(now);
             }
@@ -1232,7 +1228,6 @@ impl Plugin for Echolings {
             retry: None,
             retry_timer: None,
             language: "en".to_owned(),
-            dark: theme_info.mode == Mode::Dark,
             race: None,
             race_lobby_timer: None,
             race_run_timer: None,

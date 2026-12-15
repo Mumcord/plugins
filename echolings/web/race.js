@@ -190,8 +190,6 @@ function apply(next) {
   const root = document.documentElement;
   state = next;
   root.lang = text("lang") || "en";
-  root.classList.toggle("dark", state.dark === true);
-  root.classList.toggle("light", state.dark !== true);
   document.body.className = `motion-${["full", "subtle"].includes(state.motion) ? state.motion : "still"}`;
   document.title = text("title");
   el.title.textContent = text("title");

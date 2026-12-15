@@ -224,7 +224,6 @@ fn the_page_state_carries_the_course_runners_and_texts() {
             level: AnimationLevel::Subtle,
             reduced: true,
         },
-        dark: true,
         me: PageRunner {
             name: "Du".into(),
             pet: page::web_picture("assets/pets/fizzle-buddy-ember-small.svg"),
@@ -238,7 +237,6 @@ fn the_page_state_carries_the_course_runners_and_texts() {
     assert_eq!(value["phase"], "racing");
     assert_eq!(value["leftMs"], 11_000);
     assert_eq!(value["motion"], "still");
-    assert_eq!(value["dark"], true);
     assert_eq!(
         value["course"].as_array().map(Vec::len),
         Some(usize::from(GOAL))
