@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Snack Race</title>
+    <link rel="stylesheet" href="/.mumcord/ui-kit-1.css" />
     <link rel="stylesheet" href="race.css" />
   </head>
   <body class="motion-still">
@@ -19,11 +20,11 @@
           <div id="zone" class="zone"></div>
           <div id="marker" class="marker"></div>
         </div>
-        <button id="hop" class="hop" type="button"></button>
+        <button id="hop" class="mc-button mc-button--primary hop" type="button"></button>
         <p id="hint" class="hint"></p>
         <p id="note" class="note" aria-live="assertive"></p>
       </section>
-      <button id="start" class="start" type="button" hidden></button>
+      <button id="start" class="mc-button mc-button--primary start" type="button" hidden></button>
       <ol id="results" class="results" hidden></ol>
     </main>
     <script src="race.js"></script>

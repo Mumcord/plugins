@@ -1,57 +1,15 @@
 :root {
-  color-scheme: light dark;
-  --bg: #fbf8f3;
-  --fg: #2a2633;
-  --muted: #6b6475;
-  --lane: #efe8dc;
-  --bar: #e4dccd;
-  --zone: #f2b84b;
-  --zone-edge: #9a6510;
-  --marker: #2a2633;
-  --accent: #6a4fd8;
-  --accent-fg: #ffffff;
-  --focus: #6a4fd8;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not(.light) {
-    --bg: #1c1a22;
-    --fg: #f1edf7;
-    --muted: #b3abc0;
-    --lane: #2b2833;
-    --bar: #36323f;
-    --zone: #e0a43a;
-    --zone-edge: #ffd27a;
-    --marker: #f1edf7;
-    --accent: #9b85ff;
-    --accent-fg: #1c1a22;
-    --focus: #9b85ff;
-  }
-}
-
-:root.dark {
-  --bg: #1c1a22;
-  --fg: #f1edf7;
-  --muted: #b3abc0;
-  --lane: #2b2833;
-  --bar: #36323f;
-  --zone: #e0a43a;
-  --zone-edge: #ffd27a;
-  --marker: #f1edf7;
-  --accent: #9b85ff;
-  --accent-fg: #1c1a22;
-  --focus: #9b85ff;
-}
-
-* {
-  box-sizing: border-box;
+  /* Colours come from Mumcord's UI kit tokens (Mumcord 0.14.0); the race only names its own parts. */
+  --lane: var(--mumcord-surface-raised);
+  --bar: var(--mumcord-surface-hover);
+  --zone: var(--mumcord-warning);
+  --zone-edge: var(--mumcord-text);
+  --marker: var(--mumcord-text);
 }
 
 body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--fg);
-  font: 15px/1.4 system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
 }
 
 main {
@@ -78,7 +36,7 @@ h1 {
 .clock {
   margin: 0;
   font-variant-numeric: tabular-nums;
-  color: var(--muted);
+  color: var(--mumcord-text-muted);
 }
 
 .status,
@@ -88,7 +46,7 @@ h1 {
 }
 
 .hint {
-  color: var(--muted);
+  color: var(--mumcord-text-muted);
   font-size: 0.9rem;
 }
 
@@ -133,7 +91,7 @@ h1 {
 }
 
 .lane.me .path {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--mumcord-accent);
   outline-offset: -2px;
 }
 
@@ -157,7 +115,7 @@ h1 {
 }
 
 .pet .blob {
-  border: 2px solid var(--fg);
+  border: 2px solid var(--mumcord-text);
   border-radius: 50% 50% 45% 45%;
   background: var(--zone);
 }
@@ -200,17 +158,6 @@ h1 {
   background: var(--marker);
 }
 
-button {
-  font: inherit;
-  border-radius: 10px;
-  cursor: pointer;
-}
-
-button:focus-visible {
-  outline: 3px solid var(--focus);
-  outline-offset: 2px;
-}
-
 .start {
   align-self: flex-start;
 }
@@ -218,11 +165,7 @@ button:focus-visible {
 .hop,
 .start {
   padding: 12px 20px;
-  border: none;
-  background: var(--accent);
-  color: var(--accent-fg);
   font-size: 1.2rem;
-  font-weight: 700;
   touch-action: manipulation;
 }
 

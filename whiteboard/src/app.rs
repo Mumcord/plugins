@@ -1556,7 +1556,6 @@ impl App {
             settings,
             relay: self.relay,
             paper: paper.name(),
-            theme: if self.dark { "dark" } else { "light" },
             reduced_motion: self.reduced_motion,
             lang: text::language(),
         }));

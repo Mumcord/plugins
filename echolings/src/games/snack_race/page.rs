@@ -97,7 +97,6 @@ pub struct PageState {
     pub course: Vec<u8>,
     /// `full`, `subtle` or `still`.
     pub motion: &'static str,
-    pub dark: bool,
     pub runners: Vec<PageRunner>,
     /// Result lines, best first, once the race is over.
     pub results: Vec<String>,
@@ -109,7 +108,6 @@ pub struct Look<'a> {
     pub t: &'a I18n,
     pub language: &'a str,
     pub motion: Motion,
-    pub dark: bool,
     /// The user's own pet: name and picture.
     pub me: PageRunner,
     /// Pictures of other pets, by session.
@@ -175,7 +173,6 @@ pub fn state(
         race_ms: RACE_MS,
         course: course(race.id),
         motion: motion_name(look.motion),
-        dark: look.dark,
         runners,
         results,
         strings: Strings {

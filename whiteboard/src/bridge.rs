@@ -1035,7 +1035,6 @@ pub struct Init {
     pub settings: BoardSettings,
     pub relay: bool,
     pub paper: &'static str,
-    pub theme: &'static str,
     pub reduced_motion: bool,
     pub lang: String,
 }

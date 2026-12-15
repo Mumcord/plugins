@@ -134,6 +134,10 @@ All texts live in `i18n/<tag>.json`; the web page's texts are in the same file u
 prefix and reach the page with its `init` message. A native test checks that `en.json` holds every
 page key from `web/board/strings-keys.json`.
 
+## Requirements
+
+The web pages use Mumcord's UI kit for plugin pages (`/.mumcord/ui-kit-1.css`), which ships with Mumcord 0.14.0. A plugin release with these pages follows once Mumcord 0.14.0 is out; until then the published version is unchanged.
+
 ## Build and test
 
 ```sh

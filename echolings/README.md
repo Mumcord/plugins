@@ -68,6 +68,10 @@ All numbers live in `src/pet/balance.rs`. Days are the user's local days.
 
 Start values: Cheer 70, Energy 80. Moods: sleeping (nap or DND), sleepy (Energy below 20), misses you (Cheer below 35), cheerful (Cheer 70 or more), otherwise content.
 
+## Requirements
+
+The Snack Race page uses Mumcord's UI kit for plugin pages (`/.mumcord/ui-kit-1.css`), which ships with Mumcord 0.14.0. A plugin release with this page follows once Mumcord 0.14.0 is out.
+
 ## Build
 
 ```sh
