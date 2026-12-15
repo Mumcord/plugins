@@ -1,0 +1,17 @@
+version = "1.1.0"
+api = 1
+size = 23528792
+sha256 = "9f7193bfa7aec61b00c4ea2ccff52076eaf50d3fa1f942e354cf69933c3d391c"
+permissions = ["ui.chat-card", "ui.dialog", "ui.webview", "chat.patterns", "ui.panel"]
+published = "2026-12-15"
+signature = """
+untrusted comment: signature from rsign secret key
+RUStYW7iMZi0HHupDc7H/Hwuxg4M2XSGBtyVrxXXutkz4HroPd4+H55Zj8HdFJUZlYTU7ZNIpshicjzhgiCGh3+C23n/+qrsSwU=
+trusted comment: timestamp:1797293135
+NiCj5mtbeocp5Pwrvkr9CEJLcQ7sjJV5ycnNXqMkjT0lXeLGwPyawlgDTy7v4GXRnQV0k8bAfVMjw0Xn4NjhDQ==
+"""
+
+[source]
+repository = "https://github.com/Mumcord/plugins.git"
+commit = "54cd53728c5dbda9373e075c2294a4786db7b88a"
+path = "eve-fit"

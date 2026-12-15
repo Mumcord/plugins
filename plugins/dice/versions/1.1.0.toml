@@ -1,0 +1,17 @@
+version = "1.1.0"
+api = 1
+size = 299926
+sha256 = "92568915c38f0fe6e3fb9958e8acc5827e9739e397bab729b614e02aa2c185db"
+permissions = ["ui.chat-card", "peers.messages", "chat.send", "chat.supersedes", "random.bytes", "commands", "ui.panel"]
+published = "2026-12-15"
+signature = """
+untrusted comment: signature from rsign secret key
+RUStYW7iMZi0HDXOmwe2jSrDdgK9K65Rs9v+TCHLtUNZ+f3TcO5ZlxePtmllCksE4tnc6mokYM1D919cWRKdLQhSv7HU+jUxVgo=
+trusted comment: timestamp:1797293114
+LPUs7Sof4FKvL7PpdVpWLjnUElBlGiFMZanmdGa0kyKohXPSAhut4wAbDPMUJt+MENDXoKSRrGjz0c0mbtaYCQ==
+"""
+
+[source]
+repository = "https://github.com/Mumcord/plugins.git"
+commit = "54cd53728c5dbda9373e075c2294a4786db7b88a"
+path = "dice"

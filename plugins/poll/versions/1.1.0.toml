@@ -1,0 +1,17 @@
+version = "1.1.0"
+api = 1
+size = 223336
+sha256 = "cc15f7f12ef2a026b563eca2eec843c8933d568b4614d5157ff26bb151204f68"
+permissions = ["ui.panel", "ui.chat-card", "peers.messages", "chat.send", "chat.supersedes", "events.presence", "chat.triggers", "notify"]
+published = "2026-12-15"
+signature = """
+untrusted comment: signature from rsign secret key
+RUStYW7iMZi0HHvqVV0V5aPh5rM9LMn0V8U9sL9G6uLSlM2z2kynh3NOeUcHLVEZ/NyaI2SEiF9M00owJSjtm60QKLjDuUOiPAw=
+trusted comment: timestamp:1797293153
+XyRnuof1jv5fgdfaDW5ZGvC29tezFW106MAHhJH/v03MjAFN20KKlpLKnSL4j5kUCJxBdb16NkwxLby0YIUUAw==
+"""
+
+[source]
+repository = "https://github.com/Mumcord/plugins.git"
+commit = "54cd53728c5dbda9373e075c2294a4786db7b88a"
+path = "poll"

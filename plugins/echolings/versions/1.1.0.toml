@@ -1,0 +1,17 @@
+version = "1.1.0"
+api = 1
+size = 637952
+sha256 = "50a37751426ee1ef14c1b5d1b084a6995dfaa915a1dfefacd22354d48a502245"
+permissions = ["ui.panel", "ui.member-badge", "ui.profile-card", "ui.dialog", "events.voice", "events.presence", "events.self", "peers.messages", "ui.chat-card", "notify", "events.chat-activity", "ui.webview"]
+published = "2026-12-15"
+signature = """
+untrusted comment: signature from rsign secret key
+RUStYW7iMZi0HARS1emAao6X2boH5uw3NWykBnEucDLex8fZB8tJbclhqD+RGVof2tZW47DedMWUu36YMh9XrlkClujcgZEcHQE=
+trusted comment: timestamp:1797293125
+fAw78Gx0Y2y6YSQpDvYWTpCk/YliMjurJx6qbHsL39dRTFdIC0UBWYzKb7toMuenugFkSXakaIC+6N8dgNESCA==
+"""
+
+[source]
+repository = "https://github.com/Mumcord/plugins.git"
+commit = "54cd53728c5dbda9373e075c2294a4786db7b88a"
+path = "echolings"

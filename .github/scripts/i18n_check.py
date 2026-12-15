@@ -3,7 +3,7 @@
 
 Usage: i18n_check.py <plugin-folder>...
 
-Every official plugin must ship i18n/<tag>.json for all 24 Mumcord languages. Each file has
+Every official plugin must ship i18n/<tag>.json for all 37 Mumcord languages. Each file has
 exactly the keys of en.json. Plural keys end in _zero/_one/_two/_few/_many/_other; the variants
 a language uses may differ, but _other must exist for every plural key.
 """
@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 LANGUAGES = (
-    "bg cs da de el en es et fi fr ga hr hu it lt lv mt nl pl pt ro sk sl sv".split()
+    "bg bs cs da de el en es et fi fr ga hi hr hu is it ja ko lt lv mt nb nl pl pt ro sk sl sr sv tlh tr uk zh zh-HK zh-TW".split()
 )
 PLURAL_SUFFIX = re.compile(r"^(.+)_(zero|one|two|few|many|other)$")
 
