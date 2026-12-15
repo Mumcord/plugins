@@ -7,7 +7,7 @@ docs/plugin-registry-format.md in Mumcord/mumcord (section "Registry source").
 Subcommands:
   changed DIFF_BASE              list "<id> <version>" for version files added or changed since DIFF_BASE
   verify ID VERSION              rebuild one version from its source and run every package check
-  i18n                           require all 24 languages in every official plugin
+  i18n                           require all 37 languages in every official plugin
   permission-diff DIFF_BASE      write the Markdown permission diff for a pull request to stdout
   build-missing OUT              rebuild and check every version without a GitHub release into OUT
   release-built OUT              create the GitHub releases for the packages in OUT
@@ -418,7 +418,7 @@ def check_i18n() -> None:
             for problem in check_folder(folder):
                 failures.append(f"{folder.name}/i18n/{problem}")
     if failures:
-        raise CheckError("official plugins must ship all 24 languages:\n" + "\n".join(failures))
+        raise CheckError("official plugins must ship all 37 languages:\n" + "\n".join(failures))
 
 
 def main(argv: list[str]) -> int:
@@ -434,7 +434,7 @@ def main(argv: list[str]) -> int:
             sys.stdout.write(permission_diff(args[0]))
         elif command == "i18n" and not args:
             check_i18n()
-            print("official plugins: all 24 languages complete")
+            print("official plugins: all 37 languages complete")
         elif command == "build-missing" and len(args) == 1:
             build_missing(Path(args[0]))
         elif command == "release-built" and len(args) == 1:

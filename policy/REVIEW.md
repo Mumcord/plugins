@@ -56,8 +56,7 @@ before merging. It checks every version file the pull request adds or changes.
   applies. The same text is in the job summary.
 - **Official plugin translations:** every official plugin (the folders `poll/`, `dice/`,
   `echolings/`, `mumbot-music/` and any registry plugin whose `[source]` is this repository) must
-  ship `i18n/<tag>.json` for all 24 Mumcord languages: `bg cs da de el en es et fi fr ga hr hu it
-  lt lv mt nl pl pt ro sk sl sv`. Each file has exactly the keys of `en.json`. Plural variants
+  ship `i18n/<tag>.json` for all 37 Mumcord languages: `bg bs cs da de el en es et fi fr ga hi hr hu is it ja ko lt lv mt nb nl pl pt ro sk sl sr sv tlh tr uk zh zh-HK zh-TW`. Each file has exactly the keys of `en.json`. Plural variants
   (`_zero`, `_one`, `_two`, `_few`, `_many`) may differ per language, but `_other` must exist for
   every plural key. The job lists the missing languages and keys. Third-party plugins only need
   `en.json`. Run it locally with `python3 .github/scripts/registry.py i18n`.

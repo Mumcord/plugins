@@ -1,0 +1,17 @@
+version = "1.1.0"
+api = "1.1"
+size = 1156396
+sha256 = "ec24ef9321daddc81dbecc354aaeeadc5af282f3fe78fa7fa72e44861499fc1e"
+permissions = ["ui.stage", "ui.webview", "ui.app-menu", "ui.dialog", "peers.relay", "events.presence", "random.bytes", "ui.side-panel", "events.voice", "chat.send", "chat.supersedes", "ui.chat-card", "commands", "files.save", "chat.post-image"]
+published = "2026-12-15"
+signature = """
+untrusted comment: signature from rsign secret key
+RUStYW7iMZi0HKkjQFIB2by2b53Sh8t/7m/+DiJmm0xaxSKGcxh5zlDOlZx4d0inOyzextQ31RZtur8a33qMLEYGQD8EKsvqZw0=
+trusted comment: timestamp:1797293167
+/kVh31kztqm8jQ0CHAN4Jo7PKI04IATl34bNgR1PzzqBEoweqrRfx7kD/9yIv7iDTY/wwPA8UAEHnpAP54R7BA==
+"""
+
+[source]
+repository = "https://github.com/Mumcord/plugins.git"
+commit = "54cd53728c5dbda9373e075c2294a4786db7b88a"
+path = "whiteboard"

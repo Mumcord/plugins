@@ -42,7 +42,7 @@ ads, tracking, payments or loot boxes.
 
 ## Are plugins translated?
 
-Yes, into all 24 Mumcord languages.
+Yes, into all 37 Mumcord languages.
 
 ## What does "Unofficial" mean?
 

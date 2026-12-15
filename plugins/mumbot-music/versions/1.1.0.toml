@@ -1,0 +1,17 @@
+version = "1.1.0"
+api = 1
+size = 303398
+sha256 = "37a130c5c2e36781f94e480d9e6d6f8b559d206e9cf719e9e24b5fa5393785c7"
+permissions = ["ui.user-menu", "ui.dialog", "events.presence", "events.self", "net.http", "secrets", "notify"]
+published = "2026-12-15"
+signature = """
+untrusted comment: signature from rsign secret key
+RUStYW7iMZi0HFoFbhjsXElCO8xkbJM9vDjl4g3CVs89oK284w0xyyHLFxIO3lnLTlxaBdPsJENVbTarxsZW3iVEw9xOaT0DNwc=
+trusted comment: timestamp:1797293144
+rn/p9ITmB9NN+5+L9ab3Z2Nn67V5Bg5MwaHo5QzyGhuhxXibQ3CIK5yp0akNagqb0+dxvixlqQvOXv79+AlwAw==
+"""
+
+[source]
+repository = "https://github.com/Mumcord/plugins.git"
+commit = "54cd53728c5dbda9373e075c2294a4786db7b88a"
+path = "mumbot-music"

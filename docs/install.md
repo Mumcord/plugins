@@ -40,4 +40,4 @@ powerful permissions are only available to official plugins. See [Safety model](
 
 ## Languages
 
-Plugins are available in all 24 Mumcord languages.
+Plugins are available in all 37 Mumcord languages.
